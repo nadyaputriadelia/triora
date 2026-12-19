@@ -23,7 +23,7 @@ CLASS_COL={"Benign":BLUE,"Malignant":CORAL}
 LOW,HIGH=.12,.49
 PAGES=["Overview","Dataset explorer","Feature selection","Model comparison","Threshold lab","Held-out results","Case explorer"]
 
-st.set_page_config(page_title="MammoAtlas | Three-zone risk research",page_icon="◉",layout="wide")
+st.set_page_config(page_title="Triora | Three-zone risk research",page_icon="◉",layout="wide")
 st.markdown("<style>"+(ROOT/"assets/style.css").read_text()+"</style>",unsafe_allow_html=True)
 
 @st.cache_data
@@ -96,7 +96,7 @@ def composition(df):
     chart(fig,315)
 
 with st.sidebar:
-    st.markdown('<div class="brand"><span class="brand-dot">◉</span>MammoAtlas</div><div class="brand-sub">Breast cancer risk stratification<br>Data Mining & Visualization · ITS</div>',unsafe_allow_html=True)
+    st.markdown('<div class="brand"><span class="brand-dot">◉</span>Triora</div><div class="brand-sub">Breast cancer risk stratification<br>Data Mining & Visualization · ITS</div>',unsafe_allow_html=True)
     page=st.radio("Explore the study",PAGES,label_visibility="collapsed")
     st.divider()
     st.caption("WDBC benchmark • 569 samples • 30 features")
@@ -316,4 +316,4 @@ elif page=="Case explorer":
         chart(fig)
     info("For study demonstration only. A historical score is not evidence of the risk or diagnosis of any other person.")
 
-st.markdown('<div class="footer">MammoAtlas · Statistical learning research dashboard · WDBC benchmark (Kaggle / UCI) · Data Mining &amp; Visualization, ITS.<br>Educational use only. No external clinical validation. <a href="https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic" target="_blank">Original dataset reference</a></div>',unsafe_allow_html=True)
+st.markdown('<div class="footer">Triora · Statistical learning research dashboard · WDBC benchmark (Kaggle / UCI) · Data Mining &amp; Visualization, ITS.<br>Educational use only. No external clinical validation. <a href="https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic" target="_blank">Original dataset reference</a></div>',unsafe_allow_html=True)
